@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mundi custodes: p_R in conclusione</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #000;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            font-family: monospace;
+        }
+        .glitch {
+            color: #fff;
+            font-size: 16px;
+            letter-spacing: 6px;
+            position: relative;
+            animation: glitch 0.8s infinite linear alternate;
+        }
+        .hidden-pr {
+            position: absolute;
+            color: #fff;
+            font-size: 120px;
+            opacity: 0.08;
+            z-index: -1;
+            animation: fade 3s infinite ease-in-out;
+            font-family: 'Saira Condensed', sans-serif;
+            font-weight: 100; 
+            font-style: italic; 
+            font-stretch: condensed;
+        }
+        @keyframes glitch {
+            0% { transform: translate(0); text-shadow: 2px 0 red, -2px 0 cyan; }
+            20% { transform: translate(2px, -1px); }
+            40% { transform: translate(-2px, 1px); }
+            60% { transform: translate(1px, 2px); text-shadow: -2px 0 red, 2px 0 cyan; }
+            80% { transform: translate(-1px, -1px); }
+            100% { transform: translate(0); }
+        }
+        @keyframes fade {
+            0%,100% { opacity: 0.05; }
+            50% { opacity: 0.15; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hidden-pr">p_R</div>
+    <div class="glitch">coming soon . . .</div>
+</body>
+</html>
